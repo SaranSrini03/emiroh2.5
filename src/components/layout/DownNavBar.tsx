@@ -1,6 +1,6 @@
 // components/Navbar.tsx
 "use client";
-import GradientButton from "@/components/buttons/GradientButton"
+import { GradientButton } from "@/lib/imports"
 
 export default function Navbar() {
   const navButtons = [

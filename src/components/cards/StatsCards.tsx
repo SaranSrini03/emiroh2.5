@@ -1,5 +1,5 @@
 "use client";
-import { ArrowUp, ArrowDown } from "lucide-react";
+import { ArrowUp, ArrowDown } from "@/lib/imports";
 
 interface StatCard {
   value: string;

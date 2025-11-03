@@ -1,5 +1,5 @@
 "use client";
-import { useState, useEffect } from "react";
+import { useState, useEffect } from "@/lib/imports";
 
 export default function SocialGallery() {
   const [currentIndex, setCurrentIndex] = useState(0);

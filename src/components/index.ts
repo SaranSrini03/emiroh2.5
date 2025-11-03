@@ -6,6 +6,7 @@ export { default as GradientButton } from "./buttons/GradientButton";
 
 // ─── Cards ──────────────────────────────────────────────
 export { default as CampaignCard } from "./cards/CampaignCard";
+export type { Campaign } from "./cards/CampaignCard";
 export { default as Card } from "./cards/Card";
 export { default as StatsCards } from "./cards/StatsCards";
 

@@ -2,7 +2,7 @@
 "use client";
 
 import {
-  Chart as ChartJS,
+  ChartJS,
   CategoryScale,
   LinearScale,
   PointElement,
@@ -11,8 +11,8 @@ import {
   Tooltip,
   Legend,
   Filler,
-} from "chart.js";
-import { Line } from "react-chartjs-2";
+  Line,
+} from "@/lib/imports";
 
 ChartJS.register(
   CategoryScale,

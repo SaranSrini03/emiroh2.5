@@ -1,4 +1,4 @@
-import { Upload } from "lucide-react";
+import { Upload } from "@/lib/imports";
 
 export default function InfluencerDetails() {
     return (

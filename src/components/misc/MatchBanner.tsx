@@ -1,8 +1,6 @@
 "use client";
 
-import { X } from "lucide-react"; // lightweight icon library (already available in shadcn setups)
-import { useState } from "react";
-import GradientButton from "../buttons/GradientButton";
+import { X, useState, GradientButton } from "@/lib/imports";
 
 interface MatchBannerProps {
   name: string;

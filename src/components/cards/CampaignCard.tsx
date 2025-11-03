@@ -1,9 +1,6 @@
 "use client";
 
-import { ReactNode } from "react";
-import GradientButton from "@/components/buttons/GradientButton";
-import { MoreVertical } from "lucide-react";
-import { motion } from "framer-motion"; 
+import { ReactNode, GradientButton, MoreVertical, motion } from "@/lib/imports"; 
 
 export interface Campaign {
   influencers: ReactNode;

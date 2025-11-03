@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import { React } from "@/lib/imports";
 
 interface SimpleLineChartPaymentsProps {
   data: { month: string; value: number }[];

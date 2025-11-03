@@ -1,8 +1,6 @@
 "use client";
 
-import { useState, ChangeEvent } from "react";
-import { AiOutlineClose } from "react-icons/ai";
-import GradientButton from "../buttons/GradientButton";
+import { useState, ChangeEvent, AiOutlineClose, GradientButton } from "@/lib/imports";
 
 interface Props {
     onClose: () => void;

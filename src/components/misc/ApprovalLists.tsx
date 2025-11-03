@@ -1,7 +1,6 @@
 "use client";
 
-import { ChevronRight } from "lucide-react";
-import Badge from "./Badge"; // import your Badge component
+import { ChevronRight, Badge } from "@/lib/imports";
 
 interface ApprovalItem {
   name: string;

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { Link } from "@/lib/imports";
 
 interface BadgeProps {
   label: string | number;

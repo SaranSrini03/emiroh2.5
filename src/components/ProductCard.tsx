@@ -1,5 +1,5 @@
 import { React, Image, Heart, ArrowUpRight, GradientButton } from "@/lib/imports";
-import Link from "next/link";
+import { Link } from "@/lib/imports";
 
 type ProductCardProps = {
   id: number;

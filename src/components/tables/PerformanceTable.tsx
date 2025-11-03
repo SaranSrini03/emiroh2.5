@@ -1,5 +1,5 @@
 "use client";
-import { Search, Filter, Info } from "lucide-react";
+import { Search, Filter, Info } from "@/lib/imports";
 
 interface PerformanceTableRow {
   influencerName: string;

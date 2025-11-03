@@ -1,4 +1,4 @@
-import { StaticImport } from "next/dist/shared/lib/get-img-props";
+import { StaticImport } from "@/lib/imports";
 
 // ===========================
 // Dashboard Item Interface

@@ -1,11 +1,5 @@
   "use client";
-  import { useState } from "react";
-  import FilterButton from "@/components/buttons/FilterButton";
-  import HubSidebar from "@/components/layout/HubSidebar";
-  import StatsCards from "@/components/cards/StatsCards";
-  import SimpleLineChartPayments from "@/components/charts/SimpleLineChartPayments";
-  import ApprovalLists from "@/components/misc/ApprovalLists";
-  import { AnimatedTable} from "@/lib/imports";
+  import { useState, FilterButton, HubSidebar, StatsCards, SimpleLineChartPayments, ApprovalLists, AnimatedTable } from "@/lib/imports";
   import { chartData, tableData as initialData, allStatsSets } from "@/data";
 
   export default function Dashboard() {

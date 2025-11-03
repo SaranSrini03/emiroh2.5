@@ -1,4 +1,4 @@
-import { Send } from "lucide-react";
+import { Send } from "@/lib/imports";
 import Button from "./ui/Button";
 export default function ContactForm() {
   return (

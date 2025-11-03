@@ -1,4 +1,4 @@
-import React from "react";
+import { React } from "@/lib/imports";
 
 type CheckboxProps = React.InputHTMLAttributes<HTMLInputElement>;
 

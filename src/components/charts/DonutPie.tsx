@@ -1,7 +1,7 @@
 // src/components/charts/DonutPieWithLegend.tsx
 "use client";
 
-import React, { useState, useMemo } from "react";
+import { React, useState, useMemo } from "@/lib/imports";
 
 export interface DonutData {
   name: string;

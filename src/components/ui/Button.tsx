@@ -1,4 +1,4 @@
-import React from "react";
+import { React } from "@/lib/imports";
 
 type ButtonProps = {
   label: string;

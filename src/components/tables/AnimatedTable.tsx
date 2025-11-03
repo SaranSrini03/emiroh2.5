@@ -7,11 +7,10 @@ import {
   TableHeader,
   TableRowContent,
   Variants,
+  FilterButton,
 } from "@/lib/imports";
 
 import { TableRowItem, TableType } from "@/data/types";
-import { Filter } from "lucide-react";
-import FilterButton from "@/components/buttons/FilterButton";
 
 const containerVariants: Variants = {
   hidden: { opacity: 0 },

@@ -1,10 +1,6 @@
 "use client";
 
-import { useState } from "react";
-import { useRouter } from "next/router";
-import BrandDetails from "../../components/join/BrandDetails";
-import InfluencerDetails from "../../components/join/InfluencerDetails";
-import GradientButton from "../../components/buttons/GradientButton";
+import { useState, useRouter, BrandDetails, InfluencerDetails, GradientButton } from "@/lib/imports";
 
 export default function JoinPage() {
   const [role, setRole] = useState<"brand" | "influencer">("brand");

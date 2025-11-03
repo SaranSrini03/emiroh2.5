@@ -1,7 +1,6 @@
 "use client";
 
-import Link from "next/link";
-import React from "react";
+import { Link, React } from "@/lib/imports";
 
 interface GradientButtonProps {
   href?: string; // Acts as link if provided

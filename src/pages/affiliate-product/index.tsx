@@ -1,13 +1,6 @@
 // app/page.tsx
 "use client";
-import DownNavBar from "@/components/layout/DownNavBar";
-import CampaignCard, { Campaign } from "@/components/cards/CampaignCard";
-import GradientButton from "@/components/buttons/GradientButton";
-import Pagination from "@/components/misc/Pagination";
-import { SlidersHorizontal } from "lucide-react";
-import { useState } from "react";
-import MatchBanner from "@/components/misc/MatchBanner";
-import CreateCampaignPopup from "@/components/popup/CreateCampaignPopup";
+import { DownNavBar, CampaignCard, GradientButton, Pagination, SlidersHorizontal, useState, MatchBanner, CreateCampaignPopup } from "@/lib/imports";
 
 export default function AffiliateDashboard() {
   const [isPopupOpen, setIsPopupOpen] = useState(false);

@@ -1,13 +1,5 @@
 "use client";
-import { Line } from "react-chartjs-2";
-import {
-  Chart as ChartJS,
-  LineElement,
-  PointElement,
-  CategoryScale,
-  LinearScale,
-  Tooltip,
-} from "chart.js";
+import { Line, ChartJS, LineElement, PointElement, CategoryScale, LinearScale, Tooltip } from "@/lib/imports";
 
 ChartJS.register(LineElement, PointElement, CategoryScale, LinearScale, Tooltip);
 

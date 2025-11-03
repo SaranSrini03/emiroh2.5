@@ -1,7 +1,6 @@
 "use client";
 
-import { Filter } from "lucide-react";
-import GradientButton from "@/components/buttons/GradientButton";
+import { Filter, GradientButton } from "@/lib/imports";
 
 interface FilterButtonProps {
   onClick?: () => void;

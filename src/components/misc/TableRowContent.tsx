@@ -1,8 +1,6 @@
 "use client";
-import { TableCell, Checkbox, Image, Badge } from "@/lib/imports";
+import { TableCell, Checkbox, Image, Badge, Link, usePathname } from "@/lib/imports";
 import { DashboardItem } from "@/data/types";
-import Link from "next/link";
-import { usePathname } from "next/navigation";
 
 export default function TableRowContent({ item }: { item: DashboardItem }) {
   const pathname = usePathname() || "";

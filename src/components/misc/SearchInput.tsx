@@ -1,6 +1,5 @@
 "use client";
-import React from "react";
-import { Search } from "lucide-react";
+import { React, Search } from "@/lib/imports";
 
 export default function SearchInput({ value, onChange, placeholder }: { value: string; onChange: (v: string) => void; placeholder?: string }) {
   return (
